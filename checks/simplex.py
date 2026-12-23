@@ -1,4 +1,4 @@
-"""Rational tetrahedra and homogeneous polynomials. Python 3.9+, standard library."""
+"""Rational tetrahedra and homogeneous polynomials. Python 3.9+"""
 from fractions import Fraction as Q
 from functools import lru_cache
 from itertools import product, permutations, combinations
