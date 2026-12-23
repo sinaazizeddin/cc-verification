@@ -1,1 +1,17 @@
-
+Parameter set: simplified
++ [0,1/2] degree 8, least normalized coefficient 0
++ [1/2,5/6] degree 6, least normalized coefficient 0
++ [5/6,1] degree 3, least normalized coefficient 226187/476280
+- [0,12/13] degree 5, least normalized coefficient 8709953/67118350
+- [12/13,1] degree 5, least normalized coefficient 0
+Signs      cells    roots    accepted by depth 0,1,2      leaves
++++           77      154        146    189     72        407
+++-           53      106        106      0      0        106
++-+           39       78         78      0      0         78
++--           33       66         66      0      0         66
+-++           22       44         44      0      0         44
+-+-           36       72         72      0      0         72
+--+           22       44         44      0      0         44
+---           15       30         30      0      0         30
+Total  297 594 586 189 72 847
+PASS. 5 pair intervals and 847 ordinary leaves. Exact rational arithmetic.

@@ -1,0 +1,3 @@
+PASS. Exact boundary expansions for +++, ++- and ---.
+PASS. Simplified 178 branch/endpoint cases, 398 exact ordinary polynomial identities plus all edge identities.
+PASS. Submitted 228 branch/endpoint cases, 472 exact ordinary polynomial identities plus all edge identities.
